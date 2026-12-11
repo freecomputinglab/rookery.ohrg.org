@@ -1,3 +1,5 @@
+## This repository has been moved to https://tangled.org/fcl.ohrg.org/rookery/tree/main/site
+
 # rookery.ohrg.org
 
 Documentation site for [`@rookery/core`](https://github.com/freecomputinglab/rookery),
